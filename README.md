@@ -1,4 +1,4 @@
-# Learn Claude - Todo Application
+# Todo List Application
 
 A modern todo list application built with Next.js 15.5.0, React 19.1.0, and TypeScript. This project demonstrates a complete task management system with a clean, responsive interface powered by Tailwind CSS 4.
 
